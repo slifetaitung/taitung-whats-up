@@ -15,7 +15,9 @@
 |---|---|
 | 已完成 | 封面＋內頁 138 頁＋封底，共 140 頁轉圖 |
 | 網站檔案 | `docs/` 資料夾（整個複製走就能用） |
-| 尚未完成 | 本機預覽確認、發布（GitHub Pages／學校主機）、真手機測試 |
+| 線上網址 | `https://whatsup.slife-taitung.com/`（GitHub Pages＋公司網域，HTTPS；舊網址 `slifetaitung.github.io/taitung-whats-up/` 會自動轉過來） |
+| 網址設定 | Squarespace DNS 的 CNAME `whatsup` → `slifetaitung.github.io`；`docs/CNAME` 是 GitHub 自動建的，**不能刪**，本機推送前先 `git pull` |
+| 尚未完成 | 真手機測試（若已測完請刪除此列） |
 
 ## PDF 檢查結果
 
