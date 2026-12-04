@@ -1,0 +1,4 @@
+# 不讓搜尋引擎爬取書頁圖片（版權考量，2026-12-04）
+# 網頁本身不擋：搜尋引擎要讀得到 index.html 裡的 noindex 才會不收錄
+User-agent: *
+Disallow: /pages/
